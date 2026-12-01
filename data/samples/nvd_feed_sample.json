@@ -1,0 +1,93 @@
+{
+  "format": "NVD_CVE",
+  "version": "2.0",
+  "vulnerabilities": [
+    {
+      "asset_host": "vpn-concentrator-01",
+      "asset_ip": "10.10.0.10",
+      "owner_team": "Network Security",
+      "asset_criticality": "Tier-0",
+      "remediation_guidance": "Apply Ivanti Connect Secure XML mitigation and upgrade to patched firmware release.",
+      "cve": {
+        "id": "CVE-2024-21887",
+        "published": "2026-11-24T12:00:00.000Z",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "A command injection vulnerability in web components of Ivanti Connect Secure allows an authenticated administrator to send specially crafted requests and execute arbitrary commands on the appliance."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "nvd@nist.gov",
+              "cvssData": {
+                "version": "3.1",
+                "baseScore": 9.1,
+                "baseSeverity": "CRITICAL"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "asset_host": "ci-gitlab-01",
+      "asset_ip": "10.10.8.12",
+      "owner_team": "Platform Infrastructure",
+      "asset_criticality": "Critical",
+      "remediation_guidance": "Upgrade GitLab CE/EE to >= 16.7.2 and enforce hardware MFA for all maintainer accounts.",
+      "cve": {
+        "id": "CVE-2023-7028",
+        "published": "2026-11-17T08:30:00.000Z",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "An account takeover and spoofing issue in GitLab allows user account password reset emails to be delivered to an unverified email address."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "nvd@nist.gov",
+              "cvssData": {
+                "version": "3.1",
+                "baseScore": 10.0,
+                "baseSeverity": "CRITICAL"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "asset_host": "web-waf-03",
+      "asset_ip": "10.10.2.25",
+      "owner_team": "Cloud Operations",
+      "asset_criticality": "High",
+      "remediation_guidance": "Upgrade Apache HTTP Server to >= 2.4.58 and restrict mod_proxy backend routing.",
+      "cve": {
+        "id": "CVE-2023-43622",
+        "published": "2026-11-08T10:00:00.000Z",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "An attacker using HTTP/2 with an initial window size of 0 can cause denial of service by blocking worker threads indefinitely in Apache HTTP Server."
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "nvd@nist.gov",
+              "cvssData": {
+                "version": "3.1",
+                "baseScore": 7.5,
+                "baseSeverity": "HIGH"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
